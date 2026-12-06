@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.pdf
+*.wav
+*.mp3
+edition_output.json
+user_profiles.json
+*_Script.txt
+.DS_Store

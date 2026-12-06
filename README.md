@@ -1,14 +1,12 @@
-# MARDI-Digital-Newspaper
+# MARDI Digital Newspaper
 
-**MARDI Digital Newspaper** is a zero-dependency, autonomous intelligence pipeline built for multi-source news verification, First-Principles reasoning, WBBSE Madhyamik academic synthesis, and broadsheet PDF publishing.
+An autonomous, zero-dependency intelligence pipeline built on Node.js 22+ ES Modules for verified news retrieval, First-Principles reasoning, bilingual broadsheet PDF publishing, cited live research, and adaptive user personalization.
 
-## 3-Stage Autonomous Architecture
-1. **`NewsFetcher.js`**: Concurrent multi-source RSS ingestion, Jaccard similarity deduplication, 2-2-2 category balancing (`top_india`, `science_tech`, `world`), and Tavily API fact-verification.
-2. **`editorialBrain.js`**: Dual-LLM synthesis engine (`Gemini 3.5 Flash` primary + `Groq openai/gpt-oss-120b` automatic failover) delivering 5-pillar First-Principles micro-analysis and a bilingual English-Bengali Vocabulary Lab.
-3. **`deckMaker.js`**: Zero-dependency broadsheet HTML & headless Chrome/Chromium PDF press with dynamic binary-search font auto-fitting, offline Bengali Unicode font caching (`Noto Sans Bengali`), and A4 print layout.
-
-## Quick Run (CLI)
-    node editorialBrain.js > edition_output.json
-    node deckMaker.js edition_output.json
-
-*Engineered by subhadip Mardi — M.A.R.D.I. (Mardi's Advanced Research & Deep Tech Invention).*
+## Core Modules
+- **`NewsFetcher.js`**: Multi-source RSS ingestion, Jaccard deduplication, category balancing, and Tavily fact verification.
+- **`editorialBrain.js`**: Dual-LLM (`Gemini 3.5 Flash` + `Groq`) 5-pillar First-Principles synthesis and bilingual Vocabulary Lab.
+- **`deckMaker.js`**: Zero-dependency broadsheet HTML & A4 PDF press with embedded `Noto Sans Bengali` Unicode support.
+- **`customSearch.js`**: Perplexity-style live web research with strict citation guardrails and source verification.
+- **`recommendation.js`**: Self-learning adaptive interest scoring loop with exponential time-decay.
+- **`audio-overview.js`**: Dual-voice (`Kore` + `Charon`) bilingual WAV audio briefing engine.
+- **`main.js`**: Conversational Telegram AI orchestrator and 09:30 AM IST daily scheduler.
