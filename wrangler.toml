@@ -3,9 +3,9 @@ main = "worker.js"
 compatibility_date = "2026-01-01"
 compatibility_flags = ["nodejs_compat"]
 
-# 09:25 AM IST (03:55 UTC) Pre-Build & 09:30 AM IST (04:00 UTC) Broadcast
 [triggers]
 crons = ["55 3 * * *", "0 4 * * *"]
 
-# Cloudflare Dashboard -> Workers -> Settings -> Bindings-এ গিয়ে
-# Variable name: MARDI_KV নামে একটি KV Namespace যুক্ত করে দিও।
+[[kv_namespaces]]
+binding = "MARDI_KV"
+id = "8b31931a57544aa6a6bb9356a1d1c9a7"
