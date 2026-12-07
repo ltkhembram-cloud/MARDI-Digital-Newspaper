@@ -1,0 +1,11 @@
+name = "mardi-digital-newspaper"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# 09:25 AM IST (03:55 UTC) Pre-Build & 09:30 AM IST (04:00 UTC) Broadcast
+[triggers]
+crons = ["55 3 * * *", "0 4 * * *"]
+
+# Cloudflare Dashboard -> Workers -> Settings -> Bindings-এ গিয়ে
+# Variable name: MARDI_KV নামে একটি KV Namespace যুক্ত করে দিও।
